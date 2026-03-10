@@ -1,0 +1,127 @@
+body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+      background-color: #fffaf5;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: rgba(0, 0, 0, 0.85);
+    }
+    .navbar-brand {
+      font-weight: 600;
+      color: #ffcb74 !important;
+	  font-size:30px;
+    }
+    .nav-link {
+      color: #fff !important;
+    }
+    .nav-link:hover {
+      color: #ffcb74 !important;
+    }
+
+    /* Banner */
+    .testi-banner {
+      background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover no-repeat;
+      height: 60vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+    .testi-banner::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+    }
+    .testi-banner h1 {
+      position: relative;
+      z-index: 2;
+      font-weight: 700;
+      font-size: 3rem;
+    }
+
+    /* Testimonials */
+    .testimonials-section {
+      padding: 70px 0;
+    }
+    .testi-card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+    .testi-card:hover {
+      transform: translateY(-8px);
+    }
+    .testi-img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 3px solid #ffcb74;
+    }
+    .stars {
+      color: #ffcb74;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #222;
+      color: #ccc;
+      padding: 50px 0 20px;
+      margin-top: 50px;
+    }
+    footer h5 {
+      color: #ffcb74;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 8px;
+    }
+    footer a:hover {
+      color: #ffcb74;
+    }
+    .social-icons a {
+      display: inline-block;
+      margin: 0 8px;
+      color: #ffcb74;
+      font-size: 1.5rem;
+      transition: transform 0.3s;
+    }
+    .social-icons a:hover {
+      transform: scale(1.2);
+      color: #fff;
+    }
+    .footer-bottom {
+      text-align: center;
+      border-top: 1px solid #444;
+      padding-top: 15px;
+      margin-top: 30px;
+      font-size: 0.9rem;
+    }
+
+.navbar .dropdown-menu {
+  background-color: #222;
+  border-radius: 10px;
+  padding: 0.5rem;
+}
+
+.navbar .dropdown-item {
+  transition: 0.3s;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: #ffc107;
+  color: #000 !important;
+  border-radius: 8px;
+}

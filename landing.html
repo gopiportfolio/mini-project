@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome | Delicious Bites</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Dark overlay for contrast */
+    body::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    /* Welcome text */
+    .welcome-container {
+      position: relative;
+      text-align: center;
+      color: white;
+      z-index: 2;
+      opacity: 0;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    .welcome-container h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+    }
+
+    .welcome-container p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      color: #ffcb74;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes fadeOut {
+      from { opacity: 1; }
+      to { opacity: 0; }
+    }
+
+    /* Fade out effect when leaving */
+    .fade-out {
+      animation: fadeOut 0.8s ease forwards;
+    }
+
+    @media (max-width: 768px) {
+      .welcome-container h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="welcome-container" id="welcome">
+    <h1>Welcome to <span style="color:#ffcb74;">Suvai</span></h1>
+    <p>Taste the flavor of happiness 🍽️</p>
+  </div>
+
+  <script>
+    // Show welcome text, then fade it out and redirect
+    setTimeout(() => {
+      document.getElementById('welcome').classList.add('fade-out');
+      setTimeout(() => {
+        window.location.href = "index.html";
+      }, 800); // fade out duration
+    }, 2500); // visible for 2.5 seconds
+  </script>
+</body>
+</html>

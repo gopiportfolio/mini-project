@@ -1,0 +1,127 @@
+body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: rgba(0,0,0,0.85);
+    }
+    .navbar-brand {
+      font-weight: 600;
+      color: #ffcb74 !important;
+	  font-size:30px;
+    }
+    .nav-link {
+      color: white !important;
+    }
+    .nav-link:hover {
+      color: #ffcb74 !important;
+    }
+
+    /* Banner */
+    .about-banner {
+      background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover no-repeat;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      color: white;
+      text-align: center;
+    }
+    .about-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+    }
+    .about-banner h1 {
+      position: relative;
+      z-index: 2;
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    /* About Content */
+    .about-section img {
+      border-radius: 10px;
+    }
+
+    /* Mission Section */
+    .mission {
+      background-color: #fff3cd;
+      border-radius: 15px;
+      padding: 40px;
+    }
+
+    /* Chefs Section */
+    .chef-card {
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .chef-card:hover {
+      transform: translateY(-10px);
+    }
+    .chef-card img {
+      border-radius: 15px 15px 0 0;
+    }
+
+/* Footer */
+    footer {
+      background-color: #222;
+      color: #ccc;
+      padding: 50px 0 20px;
+      margin-top: 50px;
+    }
+    footer h5 {
+      color: #ffcb74;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 8px;
+    }
+    footer a:hover {
+      color: #ffcb74;
+    }
+    .social-icons a {
+      display: inline-block;
+      margin: 0 8px;
+      color: #ffcb74;
+      font-size: 1.5rem;
+      transition: transform 0.3s;
+    }
+    .social-icons a:hover {
+      transform: scale(1.2);
+      color: #fff;
+    }
+    .footer-bottom {
+      text-align: center;
+      border-top: 1px solid #444;
+      padding-top: 15px;
+      margin-top: 30px;
+      font-size: 0.9rem;
+    }
+
+.navbar .dropdown-menu {
+  background-color: #222;
+  border-radius: 10px;
+  padding: 0.5rem;
+}
+
+.navbar .dropdown-item {
+  transition: 0.3s;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: #ffc107;
+  color: #000 !important;
+  border-radius: 8px;
+}
+
+   

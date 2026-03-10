@@ -1,0 +1,240 @@
+body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Header/Navbar */
+    .navbar {
+      background: rgba(0,0,0,0.8);
+    }
+    .navbar-brand {
+      font-weight: 600;
+      color: #ffcb74 !important;
+      font-size:30px;
+    }
+    .nav-link {
+      color: #fff !important;
+      transition: color 0.3s;
+    }
+    .nav-link:hover {
+      color: #ffcb74 !important;
+    }
+
+    /* Hero Section (Split Banner) */
+.hero {
+  min-height: 100vh;
+  background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.6); /* Dark overlay */
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-top: 15px;
+  max-width: 500px;
+}
+
+.hero-dish {
+  max-width: 100%;
+  border: 5px solid #ffcb74;
+  transition: transform 0.4s;
+}
+
+.hero-dish:hover {
+  transform: scale(1.05);
+}
+
+/* Make text center on mobile */
+@media (max-width: 767px) {
+  .hero {
+    text-align: center;
+    padding-top: 80px;
+  }
+  .hero img {
+    margin-top: 30px;
+  }
+}
+
+
+    /* Dish Categories */
+    .categories {
+      padding: 60px 0;
+    }
+    .category-card {
+      transition: transform 0.3s, box-shadow 0.3s;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .category-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .category-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    /* About Section */
+    .about img {
+      border-radius: 15px;
+    }
+
+    /* Menu Section */
+    .menu-item {
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .menu-item:hover {
+      transform: translateY(-10px);
+    }
+
+   /* Chef Cards */
+.chef-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  transition: transform 0.4s;
+}
+.chef-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.chef-card:hover img {
+  transform: scale(1.1);
+}
+.chef-card .overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.4s ease;
+}
+.chef-card:hover .overlay {
+  opacity: 1;
+}
+.chef-card h5 {
+  color: #ffcb74;
+  font-weight: 600;
+}
+
+/* Testimonial Section */
+.testimonial-card {
+  transition: all 0.4s ease;
+}
+.testimonial-card:hover {
+  transform: translateY(-8px);
+}
+.carousel-indicators [data-bs-target] {
+  background-color: #ffb84d;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.carousel-indicators .active {
+  background-color: #ff9900;
+}
+
+
+
+  /* Catering Services */
+.service-card {
+  transition: all 0.4s ease;
+  background-color: #fffaf5;
+}
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+}
+.service-card img {
+  transition: transform 0.3s ease;
+}
+.service-card:hover img {
+  transform: scale(1.1);
+}
+
+/* Footer */
+    footer {
+      background-color: #222;
+      color: #ccc;
+      padding: 50px 0 20px;
+      margin-top: 50px;
+    }
+    footer h5 {
+      color: #ffcb74;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 8px;
+    }
+    footer a:hover {
+      color: #ffcb74;
+    }
+    .social-icons a {
+      display: inline-block;
+      margin: 0 8px;
+      color: #ffcb74;
+      font-size: 1.5rem;
+      transition: transform 0.3s;
+    }
+    .social-icons a:hover {
+      transform: scale(1.2);
+      color: #fff;
+    }
+    .footer-bottom {
+      text-align: center;
+      border-top: 1px solid #444;
+      padding-top: 15px;
+      margin-top: 30px;
+      font-size: 0.9rem;
+    }
+
+.navbar .dropdown-menu {
+  background-color: #222;
+  border-radius: 10px;
+  padding: 0.5rem;
+}
+
+.navbar .dropdown-item {
+  transition: 0.3s;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: #ffc107;
+  color: #000 !important;
+  border-radius: 8px;
+}
